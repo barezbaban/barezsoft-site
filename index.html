@@ -3,32 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BarezSoft | AI Automation Studio</title>
+  <title>Kamyar Art | Wall Paintings & Illustrations</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #2b0f1f;
-      --card: rgba(255, 255, 255, 0.04);
-      --stroke: rgba(255, 255, 255, 0.08);
-      --text: #e9f1ff;
-      --muted: #9fb3cf;
-      --accent: #2bf6d0;
-      --accent-2: #ffc857;
-      --shadow: 0 20px 80px rgba(0, 0, 0, 0.35);
-      --radius: 16px;
+      --bg: #fff8f3;
+      --ink: #1e0f16;
+      --muted: #5a4a54;
+      --accent: #e85a84;
+      --accent-2: #f3b8c7;
+      --card: #ffffff;
+      --stroke: rgba(0, 0, 0, 0.08);
+      --radius: 18px;
+      --shadow: 0 18px 70px rgba(30, 15, 22, 0.08);
     }
 
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(244, 31, 166, 0.18), transparent 25%),
-        radial-gradient(circle at 80% 10%, rgba(255, 127, 191, 0.16), transparent 30%),
-        var(--bg);
-      color: var(--text);
+      font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 15% 20%, rgba(232, 90, 132, 0.16), transparent 32%), radial-gradient(circle at 85% 10%, rgba(243, 184, 199, 0.22), transparent 36%), var(--bg);
+      color: var(--ink);
       line-height: 1.6;
       overflow-x: hidden;
     }
@@ -37,304 +34,183 @@
       position: sticky;
       top: 0;
       backdrop-filter: blur(16px);
-      background: rgba(7, 11, 22, 0.8);
+      background: rgba(255, 248, 243, 0.8);
       z-index: 10;
       border-bottom: 1px solid var(--stroke);
     }
 
     .nav {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 16px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 18px 24px;
     }
 
     .logo {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
       letter-spacing: -0.02em;
       font-weight: 700;
-      font-size: 1.1rem;
-      text-decoration: none;
-      color: var(--text);
     }
 
     .logo-mark {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
       display: grid;
       place-items: center;
-      color: #0a0f1d;
-      font-weight: 800;
+      font-family: 'Playfair Display', 'Manrope', serif;
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #fff;
       box-shadow: var(--shadow);
     }
 
     nav a {
       color: var(--muted);
       text-decoration: none;
-      margin-left: 22px;
-      font-weight: 500;
+      margin-left: 18px;
+      font-weight: 600;
       transition: color 0.2s ease;
     }
-
     nav a:hover { color: var(--accent); }
 
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      padding: 12px 18px;
-      border-radius: 12px;
-      font-weight: 600;
-      text-decoration: none;
-      color: #0a0f1d;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: 14px;
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
       box-shadow: var(--shadow);
       border: none;
       cursor: pointer;
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
-
     .btn.secondary {
-      color: var(--text);
-      background: transparent;
+      background: #fff;
+      color: var(--ink);
       border: 1px solid var(--stroke);
       box-shadow: none;
     }
-
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35); }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(30, 15, 22, 0.16); }
     .btn.secondary:hover { border-color: var(--accent); box-shadow: none; }
 
     .hero {
-      max-width: 1100px;
+      max-width: 1080px;
       margin: 0 auto;
-      padding: 90px 24px 60px;
+      padding: 80px 20px 50px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 32px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 26px;
       align-items: center;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--stroke);
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .eyebrow span {
-      display: inline-block;
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--accent);
     }
 
     h1 {
-      margin: 10px 0 16px;
-      font-size: clamp(2.4rem, 4vw, 3.4rem);
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
       letter-spacing: -0.03em;
-      line-height: 1.1;
+      margin: 10px 0 14px;
+      font-family: 'Playfair Display', 'Manrope', serif;
     }
+    .lead { color: var(--muted); margin: 0 0 20px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
-    .lead { color: var(--muted); font-size: 1.05rem; max-width: 580px; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
-
-    .glass {
+    .card {
       background: var(--card);
-      border: 1px solid var(--stroke);
       border-radius: var(--radius);
+      border: 1px solid var(--stroke);
+      padding: 16px;
       box-shadow: var(--shadow);
     }
 
-    .stat-card {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 18px;
-      padding: 20px;
-      margin-top: 28px;
-    }
-
-    .stat {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .stat strong { font-size: 1.4rem; }
-    .stat small { color: var(--muted); }
-
-    .panel {
-      padding: 24px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .panel::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(circle at 80% 15%, rgba(244, 31, 166, 0.16), transparent 25%),
-        radial-gradient(circle at 20% 80%, rgba(255, 127, 191, 0.14), transparent 28%);
-      pointer-events: none;
-    }
-
-    .services, .process {
-      max-width: 1100px;
+    .gallery {
+      max-width: 1080px;
       margin: 0 auto;
-      padding: 40px 24px;
+      padding: 16px 20px 60px;
       display: grid;
-      gap: 22px;
+      gap: 14px;
     }
 
-    .section-title {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1rem;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      text-transform: uppercase;
-    }
-
-    .section-title::before {
-      content: '';
-      width: 34px;
-      height: 2px;
-      background: linear-gradient(90deg, var(--accent), var(--accent-2));
-      border-radius: 3px;
-    }
-
-    .grid {
+    .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
     }
 
-    .card {
-      position: relative;
-      padding: 20px;
-      border-radius: var(--radius);
-      border: 1px solid var(--stroke);
+    figure {
       background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius);
       overflow: hidden;
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }
-
-    .card:hover { transform: translateY(-4px); border-color: var(--accent); }
-
-    .chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: rgba(43, 246, 208, 0.14);
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 0.9rem;
-    }
-
-    .card h3 { margin: 14px 0 8px; letter-spacing: -0.01em; }
-    .card p { margin: 0; color: var(--muted); }
-
-    .list {
+      margin: 0;
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      margin-top: 12px;
-      padding: 0;
-      list-style: none;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    figure:hover { transform: translateY(-3px); box-shadow: 0 18px 50px rgba(30, 15, 22, 0.14); }
+    figure img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    figcaption {
+      padding: 12px 14px;
+      color: var(--muted);
+      font-weight: 600;
     }
 
-    .list li {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--text);
+    .contact {
+      max-width: 1080px;
+      margin: 0 auto 70px;
+      padding: 20px;
     }
 
-    .dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--accent-2);
-      box-shadow: 0 0 0 4px rgba(255, 200, 87, 0.1);
-    }
-
-    .testimonial {
+    .contact .card {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-      margin-top: 12px;
+      grid-template-columns: 2fr 1fr;
+      gap: 18px;
+      align-items: center;
     }
 
-    .quote {
-      padding: 18px;
-      border: 1px solid var(--stroke);
-      border-radius: var(--radius);
-      background: var(--card);
-      color: var(--muted);
-    }
-
-    .quote strong { display: block; margin-top: 12px; color: var(--text); }
-
-    .cta {
-      max-width: 1100px;
-      margin: 28px auto 60px;
-      padding: 28px 24px;
-    }
-
-    .cta .panel { display: grid; grid-template-columns: 2fr 1fr; gap: 18px; align-items: center; }
-
-    .cta h2 { margin: 0 0 10px; letter-spacing: -0.02em; }
-    .cta p { margin: 0; color: var(--muted); }
-
-    .badges {
+    .contact-info {
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
       gap: 8px;
-      margin-top: 14px;
-    }
-
-    .badge {
-      padding: 6px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--stroke);
       color: var(--muted);
-      background: rgba(255, 255, 255, 0.02);
-      font-size: 0.9rem;
+    }
+    .contact-info strong { color: var(--ink); }
+    .contact-actions {
+      display: grid;
+      gap: 10px;
     }
 
     footer {
-      border-top: 1px solid var(--stroke);
-      padding: 26px 24px 40px;
-      color: var(--muted);
-      max-width: 1100px;
+      max-width: 1080px;
       margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
+      padding: 20px;
+      color: var(--muted);
+      border-top: 1px solid var(--stroke);
+      margin-bottom: 30px;
     }
 
-    footer strong { color: var(--text); }
-
-    @media (max-width: 780px) {
+    @media (max-width: 720px) {
       nav { display: none; }
-      .cta .panel { grid-template-columns: 1fr; }
-      .hero { padding-top: 70px; }
-      .btn { width: 100%; justify-content: center; }
+      header { position: static; }
+      .contact .card { grid-template-columns: 1fr; }
       .actions { flex-direction: column; }
+      .btn, .btn.secondary { width: 100%; }
     }
   </style>
 </head>
@@ -342,200 +218,80 @@
   <header>
     <div class="nav">
       <a class="logo" href="#top">
-        <div class="logo-mark">B</div>
-        BarezSoft
+        <div class="logo-mark">K</div>
+        Kamyar Art
       </a>
       <nav aria-label="Main navigation">
-        <a href="#collaboration">Collaboration</a>
-        <a href="#services">Services</a>
-        <a href="#process">Approach</a>
-        <a href="#cta">Contact</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <a class="btn" href="#cta">Book a consult</a>
+      <a class="btn" href="#contact">Book a mural</a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
       <div>
-        <div class="eyebrow"><span></span> AI automation studio</div>
-        <h1>Launch autonomous systems that elevate how your business runs.</h1>
-        <p class="lead">BarezSoft designs, builds, and deploys pragmatic AI automation for teams that need results now. We are currently co-building with KardWallet and Abdulla Colions to align workflows across their orgs—from workflows to copilots, we turn operations into adaptive, measurable systems.</p>
+        <p class="eyebrow" style="color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700;">Wall art & illustration</p>
+        <h1>Poetic murals and illustrations by Kamyar.</h1>
+        <p class="lead">Custom wall paintings, ink drawings, and textured canvases. Kamyar brings emotion and story into homes, cafes, and creative spaces.</p>
         <div class="actions">
-          <a class="btn" href="#cta">Schedule a call</a>
-          <a class="btn secondary" href="#services">View services</a>
-        </div>
-        <div class="stat-card glass">
-          <div class="stat">
-            <strong>70%+ time saved</strong>
-            <small>Hands-off automation that keeps humans in control.</small>
-          </div>
-          <div class="stat">
-            <strong>90-day launches</strong>
-            <small>We ship, integrate, and measure in one quarter.</small>
-          </div>
-          <div class="stat">
-            <strong>24/7 readiness</strong>
-            <small>Monitoring and governance baked into every build.</small>
-          </div>
+          <a class="btn" href="#contact">Contact Kamyar</a>
+          <a class="btn secondary" href="#gallery">View gallery</a>
         </div>
       </div>
-      <div class="panel glass">
-        <div class="chip">What we build</div>
-        <ul class="list">
-          <li><span class="dot"></span>Agentic workflows that triage, decide, and act</li>
-          <li><span class="dot"></span>AI copilots embedded in tools your team already loves</li>
-          <li><span class="dot"></span>Data-aware automation pipelines with human approval loops</li>
-          <li><span class="dot"></span>Dashboards and alerts to keep leaders in the loop</li>
+      <div class="card">
+        <strong style="font-family: 'Playfair Display', 'Manrope', serif; font-size: 1.1rem;">What she offers</strong>
+        <ul style="margin: 12px 0 0 18px; padding: 0; color: var(--muted); line-height: 1.7;">
+          <li>Custom wall murals for homes, cafes, and studios</li>
+          <li>Ink illustrations and canvas paintings</li>
+          <li>Concept sketching and site mockups before painting</li>
+          <li>On-site work with protective prep and clean finish</li>
         </ul>
-        <div class="badges">
-          <div class="badge">LLM orchestration</div>
-          <div class="badge">Process discovery</div>
-          <div class="badge">Observability</div>
-          <div class="badge">Change management</div>
-        </div>
       </div>
     </section>
 
-    <section id="collaboration" class="services">
-      <div class="section-title">Collaboration spotlight</div>
-      <div class="grid">
-        <div class="card">
-          <div class="chip">KardWallet</div>
-          <h3>Fintech workflows, co-built</h3>
-          <p>BarezSoft and KardWallet align risk, fraud, and customer ops so automation stays compliant, fast, and on-brand.</p>
-        </div>
-        <div class="card">
-          <div class="chip">Abdulla Colions</div>
-          <h3>Operations at scale</h3>
-          <p>In partnership with Abdulla Colions, we design integration-ready playbooks that keep humans in the approval loop.</p>
-        </div>
-        <div class="card">
-          <div class="chip">Joint delivery</div>
-          <h3>Three-team collaboration</h3>
-          <p>Together with KardWallet and Abdulla Colions, we run shared sprints, measure ROI, and deploy AI both teams can own.</p>
-        </div>
+    <section id="gallery" class="gallery">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+        <h2 style="margin: 0; font-family: 'Playfair Display', 'Manrope', serif; letter-spacing: -0.02em;">Selected works</h2>
+        <p style="margin: 0; color: var(--muted);">Tap to view details. High-res available on request.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure>
+          <img src="images/ven1.png" alt="Ink illustration of two figures embracing">
+          <figcaption>Ink on canvas — intimate embrace (2021)</figcaption>
+        </figure>
+        <figure>
+          <img src="images/ven2.png" alt="Surreal portrait with tears and smoke">
+          <figcaption>Surreal portrait — smoke and tears (2021)</figcaption>
+        </figure>
+        <figure>
+          <img src="images/ven3.png" alt="Textured painting of a red wine bottle and glass">
+          <figcaption>Textured oils — wine still life (2009 vintage)</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section id="services" class="services">
-      <div class="section-title">Services</div>
-      <div class="grid">
-        <div class="card">
-          <div class="chip">Automation Audits</div>
-          <h3>Find the high-leverage wins</h3>
-          <p>We map your processes, quantify savings, and prioritize AI automation that lands in weeks, not years.</p>
-        </div>
-        <div class="card">
-          <div class="chip">Agent Design</div>
-          <h3>Autonomous workflows with guardrails</h3>
-          <p>Design and ship task-specific agents that handle intake, routing, and execution with clear escalation paths.</p>
-        </div>
-        <div class="card">
-          <div class="chip">Copilots</div>
-          <h3>Assistive AI built into your tools</h3>
-          <p>Custom copilots for CRM, support desks, and ops consoles that draft, summarize, and recommend next steps.</p>
-        </div>
-        <div class="card">
-          <div class="chip">Data + Integrations</div>
-          <h3>Connect everything you rely on</h3>
-          <p>Secure integrations with data warehouses, SaaS apps, and internal APIs to keep automation grounded in truth.</p>
-        </div>
-        <div class="card">
-          <div class="chip">Governance</div>
-          <h3>Compliance, monitoring, and fallbacks</h3>
-          <p>Observability dashboards, policy checks, and human-in-the-loop controls to keep AI behavior predictable.</p>
-        </div>
-        <div class="card">
-          <div class="chip">Enablement</div>
-          <h3>Upskill your team</h3>
-          <p>Playbooks, trainings, and co-building sessions so your team can extend and maintain automations confidently.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="process" class="process">
-      <div class="section-title">How we work</div>
-      <div class="grid">
-        <div class="card">
-          <div class="chip">01</div>
-          <h3>Discover</h3>
-          <p>We audit workflows, data readiness, and success metrics. Together we pick a lighthouse use case with measurable impact.</p>
-        </div>
-        <div class="card">
-          <div class="chip">02</div>
-          <h3>Design</h3>
-          <p>Architect agents, approvals, and integrations with clear safety and compliance requirements baked in.</p>
-        </div>
-        <div class="card">
-          <div class="chip">03</div>
-          <h3>Ship</h3>
-          <p>We build, test, and deploy in tight iterations—getting a pilot live within 6 weeks.</p>
-        </div>
-        <div class="card">
-          <div class="chip">04</div>
-          <h3>Scale</h3>
-          <p>Monitor performance, add coverage, and train your team so automation becomes an owned capability.</p>
-        </div>
-      </div>
-      <div class="testimonial">
-        <div class="quote">
-          "BarezSoft delivered an on-brand AI copilot for our support org in under two months. Ticket resolution time dropped overnight."
-          <strong>Head of CX, SaaS company</strong>
-        </div>
-        <div class="quote">
-          "They treat automation like a product. Clear milestones, measurable ROI, and governance we could sign off on."
-          <strong>Operations Lead, Logistics</strong>
-        </div>
-      </div>
-    </section>
-
-    <section id="cta" class="cta">
-      <div class="panel glass">
+    <section id="contact" class="contact">
+      <div class="card">
         <div>
-          <div class="section-title">Let’s build</div>
-          <h2>Ready for automation that ships and sticks?</h2>
-          <p>Tell us about your workflows and we will design a path to autonomous operations within 90 days.</p>
+          <h2 style="margin: 0 0 8px; font-family: 'Playfair Display', 'Manrope', serif;">Book Kamyar</h2>
+          <div class="contact-info">
+            <div><strong>Email:</strong> <a href="mailto:kamyarartist98@gmail.com" style="color: var(--accent); text-decoration: none;">kamyarartist98@gmail.com</a></div>
+            <div><strong>Phone:</strong> <a href="tel:+9647518905472" style="color: var(--accent); text-decoration: none;">+964 751 890 5472</a></div>
+            <div>Available for wall paintings, illustrations, and custom commissions.</div>
+          </div>
         </div>
-        <div style="display: grid; gap: 10px;">
-          <a class="btn" href="mailto:hello@barezsoft.com">Email us</a>
-          <a class="btn secondary" href="#top">Back to top</a>
-          <div class="badge">Availability: Accepting 2 new clients this quarter</div>
+        <div class="contact-actions">
+          <a class="btn" href="mailto:kamyarartist98@gmail.com">Send an email</a>
+          <a class="btn secondary" href="tel:+9647518905472">Call now</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div>
-      <strong>BarezSoft</strong><br>
-      AI automation studio building agentic workflows, copilots, and data-aware systems.
-    </div>
-    <div>
-      <strong>Contact</strong><br>
-      hello@barezsoft.com<br>
-      Based in Europe — working globally
-    </div>
-    <div>
-      <strong>Focus areas</strong><br>
-      Revenue operations<br>
-      Customer support<br>
-      Back-office automation<br>
-      Platform engineering
-    </div>
+    <div>© Kamyar Art — Wall paintings, drawings, and illustrations.</div>
   </footer>
-
-  <script>
-    // Smooth scroll for same-page anchors
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', (e) => {
-        const target = document.querySelector(anchor.getAttribute('href'));
-        if (target) {
-          e.preventDefault();
-          target.scrollIntoView({ behavior: 'smooth' });
-        }
-      });
-    });
-  </script>
 </body>
 </html>
